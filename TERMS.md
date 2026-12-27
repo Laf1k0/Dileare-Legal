@@ -4,7 +4,7 @@
 
 **Last updated December 13, 2026**
 
-By downloading or using the "Dictionary - Learn and Repeat" mobile application (the "App"), these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app.
+By downloading or using the "Dileare" mobile application (the "App"), these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app.
 
 ## 1. Use of the App
 Vlad Horovodnikov grants you a personal, non-exclusive, non-transferable, limited license to use the App for personal, non-commercial purposes. You are not allowed to attempt to extract the source code of the app, translate the app into other languages, or make derivative versions.
