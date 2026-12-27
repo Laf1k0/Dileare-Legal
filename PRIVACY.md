@@ -4,7 +4,7 @@
 
 **Last updated December 13, 2026**
 
-This Privacy Policy describes how Vlad Horovodnikov ("we," "us," or "our") handles your personal information when you use the "Dictionary - Learn and Repeat" mobile application (the "App").
+This Privacy Policy describes how Vlad Horovodnikov ("we," "us," or "our") handles your personal information when you use the "Dileare" mobile application (the "App").
 
 ## 1. Information We Collect
 - **Personal data.** The App works without a separate account. If you email us for support, we receive your email address and the information you choose to send. We use it to respond to your request.
